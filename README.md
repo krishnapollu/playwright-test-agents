@@ -209,14 +209,6 @@ The project uses standard Playwright configuration with:
 - Test Framework: Playwright with TypeScript
 - Reporting: HTML reports with screenshots and traces
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
 ## 🤖 About AI Test Agents
 
 This project demonstrates the revolutionary potential of **AI-powered test automation agents**. These intelligent systems can:
@@ -252,12 +244,3 @@ For detailed test scenarios and coverage, see [practice-software-testing-test-pl
 - [Test Plan Document](./practice-software-testing-test-plan.md)
 - [AI Test Automation Research](https://playwright.dev/)
 
-## 📄 License
-
-This project is for educational and demonstration purposes, showcasing AI-driven test automation capabilities.
-
----
-
-**Built with** ❤️ **using AI-Powered Playwright Test Agents & TypeScript**
-
-*Demonstrating the future of intelligent test automation where AI agents autonomously create, maintain, and optimize comprehensive test suites.*
